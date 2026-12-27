@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "NUL character sanitizer",
+    "description": "Removes NUL (U+0000) from model-visible prompts, runtime context, tool results, and model output before they enter the Session log. It does not edit existing Session history: start a new session after enabling it, because already-recorded NUL characters must be repaired separately."
+  }
+}

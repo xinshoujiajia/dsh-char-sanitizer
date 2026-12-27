@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-char-sanitizer
+      name: '@local/dsh-char-sanitizer'
+      config: {}
